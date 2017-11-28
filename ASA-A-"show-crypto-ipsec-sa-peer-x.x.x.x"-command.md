@@ -1,4 +1,5 @@
-`peer address: ---ASA B public IP---
+`
+    peer address: ---ASA B public IP---
     Crypto map tag: NebraskaLink_map, seq num: 1, local addr: ---ASA A public IP---
 
       access-list NebraskaLink_cryptomap extended permit ip 172.30.0.0 255.255.248.0 192.168.0.0 255.255.255.0
